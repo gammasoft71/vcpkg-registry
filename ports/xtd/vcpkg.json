@@ -1,0 +1,18 @@
+{
+  "name": "xtd",
+  "version-string": "0.1.2-beta",
+  "description": "Modern C++20/23 framework to create CLI, GUI and xUnit applications",
+  "homepage": "https://gammasoft71.github.io/xtd",
+  "license": "MIT",
+  "dependencies": [
+    "wxwidgets",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}

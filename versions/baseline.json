@@ -1,0 +1,8 @@
+{
+  "default": {
+    "xtd": {
+      "baseline": "0.1.2-beta",
+      "port-version": 0
+    }
+  }
+}
