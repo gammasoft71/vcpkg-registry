@@ -1,7 +1,7 @@
 {
   "versions": [
     {
-      "git-tree": "<GIT_TREE_HASH>",
+      "git-tree": "541fd1a9ecdcfa41b07ce2615071eec9345a5dca",
       "version-string": "0.1.2-beta",
       "port-version": 0
     }
