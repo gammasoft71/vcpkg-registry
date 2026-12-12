@@ -7,17 +7,13 @@ vcpkg_from_github(
     HEAD_REF master
 )
 
-# Temporary fix for parallel race condition in settings and resources generators.
-# Remove this line in v1.0.0 once atomic file generation is implemented.
-set(VCPKG_MAX_CONCURRENCY 1)
-
 vcpkg_cmake_configure(
     SOURCE_PATH "${SOURCE_PATH}"
 )
 
 vcpkg_cmake_install()
 
-vcpkg_cmake_config_fixup(CONFIG_PATH lib/cmake/xtd)
+vcpkg_cmake_config_fixup(CONFIG_PATH cmake)
 
 vcpkg_copy_tools(TOOL_NAMES xtdc xtdc-gui guidgen AUTO_CLEAN)
 
