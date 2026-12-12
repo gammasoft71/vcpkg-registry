@@ -1,8 +1,9 @@
 {
   "versions": [
     {
+      "$comment": "The git-tree value is provided by the following command : `git rev-parse HEAD:ports/xtd`",
       "git-tree": "541fd1a9ecdcfa41b07ce2615071eec9345a5dca",
-      "version-string": "0.1.2-beta",
+      "version-string": "0.1.3-beta",
       "port-version": 0
     }
   ]

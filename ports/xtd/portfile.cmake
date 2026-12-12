@@ -2,7 +2,8 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO gammasoft71/xtd
     REF "v${VERSION}"
-    SHA512 "58a7127670111f8506e66eb48deb79e7a3bb8886812ca9f57bab8ffc0bd21ec7757296571cb2d008e0dea1ea9f6cf4b1dd9acb225f637412643e1f234d2c1b16"
+    # SAJ512 is provided by the following command : ` curl -sL https://github.com/gammasoft71/xtd/archive/refs/tags/v0.1.3-beta.tar.gz | shasum -a 512`
+    SHA512 "3803c57d14baf6b9c2bab93471157c6ac632a598ccc48da45017ea012e4c37ed157cb5592bf2eda22dc530da57182f292693d8808cfa5d08549ac44dbbf7bed4"
     HEAD_REF master
 )
 

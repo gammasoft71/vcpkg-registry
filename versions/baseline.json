@@ -1,7 +1,7 @@
 {
   "default": {
     "xtd": {
-      "baseline": "0.1.2-beta",
+      "baseline": "0.1.3-beta",
       "port-version": 0
     }
   }
