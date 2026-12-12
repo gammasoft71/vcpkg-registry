@@ -19,4 +19,4 @@ vcpkg_copy_tools(TOOL_NAMES xtdc xtdc-gui guidgen AUTO_CLEAN)
 
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include" "${CURRENT_PACKAGES_DIR}/debug/share")
 
-vcpkg_install_copyright(FILE_PATH "${SOURCE_PATH}/LICENSE.md")
+vcpkg_install_copyright("${SOURCE_PATH}/LICENSE.md")
