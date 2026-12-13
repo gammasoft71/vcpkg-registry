@@ -5,7 +5,6 @@
   "homepage": "https://gammasoft71.github.io/xtd",
   "license": "MIT",
   "dependencies": [
-    "wxwidgets",
     {
       "name": "vcpkg-cmake",
       "host": true
@@ -13,6 +12,7 @@
     {
       "name": "vcpkg-cmake-config",
       "host": true
-    }
+    },
+    "wxwidgets"
   ]
 }
