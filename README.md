@@ -21,9 +21,9 @@ To install [xtd](https://github.com/gammasoft71/xtd) v0.1.3-beta execute the fol
 ### On Linux or macOS
   
 ```shell
- cd $HOME
- mkdir Projects && cd Projects
- git clone https://github.com/gammasoft71/vcpkg-registry 
- cd $VCPKG_ROOT
+cd $HOME
+mkdir Projects && cd Projects
+git clone https://github.com/gammasoft71/vcpkg-registry 
+cd $VCPKG_ROOT
 vcpkg install xtd --overlay-ports=$HOME/Projects/vcpkg-registry/ports
 ```
