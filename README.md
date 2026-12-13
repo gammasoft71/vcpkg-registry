@@ -7,6 +7,8 @@ This project provides the files needed to install [gammasoft71](https://github.c
 
 ## xtd
 
+[xtd](https://github.com/gammasoft71/xtd) (pronounced "extend") is a modern C++20 framework for creating console (CLI), forms (GUI) and unit test (xUnit) multiplatform applications and libraries.
+
 ### Install
 
 To install [xtd](https://github.com/gammasoft71/xtd) v0.1.3-beta run the following commands.
