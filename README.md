@@ -1,12 +1,12 @@
 # vcpkg-registry
 
-This project provides the files needed to install [gammasoft71](https://github/gammasoft71) projects with [vcpkg](https://vcpkg.io/).
+This project provides the files needed to install [gammasoft71](https://github.com/gammasoft71) projects with [vcpkg](https://vcpkg.io/).
 
 ## xtd
 
 You need to install vcpkg before install xtd.
 
-To install [xtd](https://github/gammasoft71/xtd) v0.1.3-beta execute the following commands.
+To install [xtd](https://github.com/gammasoft71/xtd) v0.1.3-beta execute the following commands.
 
  ### On Windows
  
