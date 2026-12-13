@@ -13,10 +13,10 @@ vcpkg_cmake_configure(
 
 vcpkg_cmake_install()
 
-vcpkg_cmake_config_fixup(CONFIG_PATH cmake)
+vcpkg_copy_tools(TOOL_NAMES guidgen guidgen-gui sleepfor xtdc xtdc-gui AUTO_CLEAN)
 
-vcpkg_copy_tools(TOOL_NAMES xtdc xtdc-gui guidgen AUTO_CLEAN)
+vcpkg_cmake_config_fixup(CONFIG_PATH cmake)
 
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include" "${CURRENT_PACKAGES_DIR}/debug/share")
 
-vcpkg_install_copyright("${SOURCE_PATH}/LICENSE.md")
+vcpkg_install_copyright(FILE_LIST "${SOURCE_PATH}/LICENSE.md")
