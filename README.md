@@ -2,9 +2,10 @@
 
 This project provides the files needed to install [gammasoft71](https://github.com/gammasoft71) projects with [vcpkg](https://vcpkg.io/).
 
-## xtd
+> [!IMPORTANT]
+> You need to install [vcpkg](https://vcpkg.io/) on your OS before installing any [gammasoft71](https://github.com/gammasoft71) project.
 
-You need to install vcpkg before install xtd.
+## xtd
 
 To install [xtd](https://github.com/gammasoft71/xtd) v0.1.3-beta execute the following commands.
 
