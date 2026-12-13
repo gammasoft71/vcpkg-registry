@@ -62,6 +62,7 @@ vcpkg_install_copyright(FILE_LIST "${SOURCE_PATH}/LICENSE.md")
 To add or update `versions/baseline.json` and `versions/x-/xtd.json` files execute the following line :
 
 ```shell
+vcpkg format-manifest "C:\Users\yves\Projects\vcpkg-registry\ports\xtd\vcpkg.json
 vcpkg --x-builtin-ports-root=./ports --x-builtin-registry-versions-dir=./versions x-add-version xtd --overwrite-version --verbose
 ```
 
