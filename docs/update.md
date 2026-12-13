@@ -47,7 +47,7 @@ vcpkg_from_github(
 )
 
 vcpkg_cmake_configure(
-    SOURCE_PATH "${SOURCE_PATH}"
+  SOURCE_PATH "${SOURCE_PATH}"
 )
 
 vcpkg_cmake_install()
@@ -57,67 +57,19 @@ file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include" "${CURRENT_PACKAGES_
 vcpkg_install_copyright(FILE_LIST "${SOURCE_PATH}/LICENSE.md")
 ```
 
-* versions/baseline.json
+* versions/baseline.json and versions/x-/xtd.json
 
-For example for xtd `v0.1.3-beta` version, update the `baseline ` to look-like :
+To add or update `versions/baseline.json` and `versions/x-/xtd.json` files execute the following line :
 
-```json
-{
-  "default": {
-    "xtd": {
-      "baseline": "0.1.3-beta",
-      "port-version": 0
-    }
-  }
-}
+```shell
+vcpkg --x-builtin-ports-root=./ports --x-builtin-registry-versions-dir=./versions x-add-version xtd --overwrite-version --verbose
 ```
 
-* versions/X-/xtd.json
-
-For example for xtd `v0.1.3-beta` version, update the `version-string ` and  `git-tree` to look-like :
-
-```json
-{
-  "versions": [
-    {
-      "git-tree": "<GIT-TREE VALUE>",
-      "version-string": "0.1.3-beta",
-      "port-version": 0
-    }
-  ]
-}
-```
+* Commit vcpkg-registry project
 
 Adds and commits the vcpkg-registry project to GitHub with the command
 
 ```shell
 git add --all
-git commit -m  "Update xtd version database"
-```
-
-Gets the `git-tree value`with the following command :
-
-```shell
-git rev-parse HEAD:ports/xtd
-```
-
-Replace `<GIT-TREE VALUE>` by the result  and update the  `git-tree` to look-like :
-
-```json
-{
-  "versions": [
-    {
-      "git-tree": "d73540a703e06a5d04e3ef14197198c783fe6686",
-      "version-string": "0.1.3-beta",
-      "port-version": 0
-    }
-  ]
-}
-```
-
-Adds and commits the vcpkg-registry project to GitHub with the command
-
-```shell
-git add --all
-git commit -m  "Update xtd version database"
+git commit -m  "Update xtd 0.1.3-beta git-tree"
 ```
